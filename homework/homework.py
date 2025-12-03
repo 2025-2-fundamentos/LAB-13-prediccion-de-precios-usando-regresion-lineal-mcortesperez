@@ -162,7 +162,7 @@ metrics = [
         "dataset": "test",
         "r2": r2_score(y_test, y_pred_test),
         "mse": mean_squared_error(y_test, y_pred_test),
-        "mad": mean_absolute_error(y_test, y_pred_test),
+        "mad": mean_absolute_error(y_test, y_pred_test)
     },
 ]
 
